@@ -1,0 +1,4 @@
+com/mycompany/visitcounterejb/resources/JakartaEE10Resource.class
+com/mycompany/visit/VisitCounterBean.class
+com/mycompany/visitcounterejb/JakartaRestConfiguration.class
+com/mycompany/visit/VisitServlet.class
